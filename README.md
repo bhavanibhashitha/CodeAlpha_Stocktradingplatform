@@ -25,8 +25,8 @@ A console-based stock trading simulation written in Java using Object-Oriented P
 ```bash
 git clone https://github.com/bhavanibhashitha/CodeAlpha_Stocktradingplatform.git
 cd CodeAlpha_Stocktradingplatform
-javac Stocktradingplatform.java
-java Stocktradingplatform
+javac StockTradingPlatform.java
+java StockTradingPlatform
 ```
 
 ## 📋 Menu Options
